@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story Bank Coach</title><link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+<section id="p-auth" aria-labelledby="auth-title">
+  <div class="auth-brand">Story Bank Coach</div>
+  <div class="auth-card">
+    <h1 id="auth-title">Your experience deserves a great story.</h1>
+    <p class="muted">Sign in or create an account to start coaching.</p>
+    <div class="auth-tabs" role="tablist" aria-label="Account options">
+      <button type="button" class="auth-tab on" data-auth-tab="login" role="tab" aria-selected="true">Log in</button>
+      <button type="button" class="auth-tab" data-auth-tab="register" role="tab" aria-selected="false">Register</button>
+    </div>
+    <p id="auth-message" class="form-message" role="alert" hidden></p>
+    <form id="login-form" class="auth-form">
+      <label for="login-email">Email</label>
+      <input id="login-email" name="email" type="email" autocomplete="email" required>
+      <label for="login-password">Password</label>
+      <div class="password-field"><input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <button type="button" class="password-toggle" data-toggle-password="login-password" aria-label="Show password">Show</button></div>
+      <button class="btn primary auth-submit" type="submit">Log in</button>
+    </form>
+    <form id="register-form" class="auth-form" hidden>
+      <label for="register-name">Name</label>
+      <input id="register-name" name="name" type="text" autocomplete="name" required>
+      <label for="register-email">Email</label>
+      <input id="register-email" name="email" type="email" autocomplete="email" required>
+      <label for="register-password">Password</label>
+      <input id="register-password" name="password" type="password" autocomplete="new-password" required aria-describedby="password-hint">
+      <small id="password-hint" class="muted">At least 8 characters, including a letter and a number.</small>
+      <label for="register-confirm">Confirm password</label>
+      <input id="register-confirm" name="confirm_password" type="password" autocomplete="new-password" required>
+      <button class="btn primary auth-submit" type="submit">Create account</button>
+    </form>
+  </div>
+</section>
+
+<div id="app-shell" hidden>
+  <aside class="side">
+    <div class="brand">Story Bank Coach</div>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#home" data-p="home">Home</a><a href="#coach" data-p="coach">Coach</a>
+      <a href="#bank" data-p="bank">Story Bank</a><a href="#rules" data-p="rules">Rules</a>
+      <a href="#progress" data-p="progress">Progress</a>
+      <a href="#settings" data-p="settings">Settings</a>
+    </nav>
+    <div class="account">
+      <span id="user-name"></span>
+      <button id="logout" type="button" class="btn ghost logout">Log out</button>
+    </div>
+  </aside>
+  <main>
+    <section id="p-home" class="page">
+      <p class="eyebrow">YOUR INTERVIEW STORY COACH</p>
+      <h1 id="welcome">Welcome back</h1>
+      <div class="hero">
+        <div><p class="eyebrow">REAL EXPERIENCE. BETTER ANSWERS.</p>
+          <h2>Turn your real experience into interview-winning stories.</h2>
+          <p>Build a story bank that sounds like you, then rehearse with a coach that learns what works for you.</p>
+          <div class="row"><a class="btn primary" href="#coach">Start coaching</a><a class="btn hero-ghost" href="#rules">See how it learns</a></div>
+        </div><div class="hero-art" aria-hidden="true"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-note">Your real work<br><strong>becomes your story</strong></div></div>
+      </div>
+      <div id="home-stats" class="stats-row"></div>
+      <h2 class="section-title">Coaching that works with you</h2>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-mark indigo-mark">01</span><h3>Ask first</h3><p>Your stories come from your real experience. The coach asks instead of making assumptions.</p></article>
+        <article class="feature-card"><span class="feature-mark violet-mark">02</span><h3>Step by step</h3><p>Move through intake, story shaping and rehearsal in clear, manageable stages.</p></article>
+        <article class="feature-card"><span class="feature-mark teal-mark">03</span><h3>Learns from you</h3><p>Your feedback shapes future replies. You can review, edit or remove learned rules.</p></article>
+      </div>
+      <h2 class="section-title">How it works</h2>
+      <ol class="how-strip"><li><span>1</span>Intake</li><li><span>2</span>Mine</li><li><span>3</span>Shape</li><li><span>4</span>Map</li><li><span>5</span>Rehearse</li></ol>
+    </section>
+    <section id="p-coach" class="page">
+      <div id="banner" class="banner" hidden></div>
+      <ol id="stepper" class="stepper"></ol><p id="header" class="muted"></p>
+      <div id="chat" class="chat" aria-live="polite"></div>
+      <div id="fb" class="card fb" hidden>
+        <h3>How was this stage?</h3>
+        <div class="row"><button class="btn ghost" data-r="5" aria-label="Helpful"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H3v-9h4zm0 0l4-8a2 2 0 0 1 2 2v4h6a2 2 0 0 1 2 2l-1 6a2 2 0 0 1-2 2H7"/></svg> Helpful</button>
+        <button class="btn ghost" data-r="2" aria-label="Not helpful"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="transform:rotate(180deg)"><path d="M7 11v9H3v-9h4zm0 0l4-8a2 2 0 0 1 2 2v4h6a2 2 0 0 1 2 2l-1 6a2 2 0 0 1-2 2H7"/></svg> Not helpful</button></div>
+        <div class="chips" id="chips"></div><label for="fbtext" class="muted">Anything else? (optional)</label>
+        <textarea id="fbtext" rows="2" placeholder="e.g. I struggle with conflict stories"></textarea>
+        <div class="row"><button class="btn" id="fbsend">Send feedback</button><button class="btn ghost" id="fbskip">Skip</button></div>
+      </div>
+      <form id="form" class="row inputrow"><label class="sr" for="msg">Your message</label>
+        <textarea id="msg" rows="2" placeholder="Type your answer..."></textarea>
+        <div class="col"><button class="btn" id="send">Send</button><button type="button" class="btn ghost" id="idk">I don't understand</button><button type="button" class="btn ghost" id="skipq">Skip</button></div></form>
+      <div id="done" class="card" hidden><p>Session complete. Your feedback has been turned into rules.</p><button class="btn" id="newsess">Start next session</button></div>
+    </section>
+    <section id="p-bank" class="page"><h1>Story Bank</h1><div id="gaps"></div><div id="stories" class="grid"></div></section>
+    <section id="p-rules" class="page"><h1>Learned rules</h1><p class="muted">Rules are built from your feedback and injected into every session. Edit, disable or delete any of them.</p><div id="rulebox"></div></section>
+    <section id="p-progress" class="page"><h1>Progress</h1>
+      <div class="row"><div class="seg"><button class="btn ghost on" data-src="live">My sessions</button><button class="btn ghost" data-src="sim">Demo simulation</button></div><button class="btn" id="runsim">Run demo simulation</button></div>
+      <p id="simnote" class="muted"></p><div id="charts" class="grid3"></div><div id="compare"></div></section>
+    <section id="p-settings" class="page"><h1>Settings</h1>
+      <div class="card"><h3>Upload CV (PDF or text)</h3><p class="muted">Used only as data to suggest which experiences to mine.</p><input type="file" id="cv" accept=".pdf,.txt,.md"><p id="cvmsg" class="muted"></p></div>
+      <div class="card"><h3>Your data</h3><div class="row"><a class="btn ghost" href="/api/export" target="_blank">Export my data</a><button class="btn danger" id="wipe">Delete all my data</button></div></div>
+      <div class="card account-delete"><h3>Delete your account</h3><p class="muted">Permanently remove your account and all data belonging to it.</p><button class="btn danger" id="delete-account">Delete my account</button></div>
+    </section>
+  </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

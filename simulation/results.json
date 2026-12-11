@@ -1,0 +1,267 @@
+{
+  "sessions": [
+    {
+      "n": 1,
+      "session_id": 1,
+      "avg_rating": 3.6,
+      "clarifying": 5,
+      "avg_len": 26.0,
+      "rules_followed": null,
+      "weak_share": 0,
+      "coverage": 3,
+      "n_rules_at_start": 0
+    },
+    {
+      "n": 2,
+      "session_id": 2,
+      "avg_rating": 4.75,
+      "clarifying": 0,
+      "avg_len": 13.9,
+      "rules_followed": 100,
+      "weak_share": 67,
+      "coverage": 4,
+      "n_rules_at_start": 2
+    },
+    {
+      "n": 3,
+      "session_id": 3,
+      "avg_rating": 5.0,
+      "clarifying": 0,
+      "avg_len": 12.7,
+      "rules_followed": 100,
+      "weak_share": 67,
+      "coverage": 4,
+      "n_rules_at_start": 3
+    },
+    {
+      "n": 4,
+      "session_id": 4,
+      "avg_rating": 5.0,
+      "clarifying": 0,
+      "avg_len": 11.6,
+      "rules_followed": 100,
+      "weak_share": 33,
+      "coverage": 5,
+      "n_rules_at_start": 3
+    },
+    {
+      "n": 5,
+      "session_id": 5,
+      "avg_rating": 5.0,
+      "clarifying": 0,
+      "avg_len": 11.9,
+      "rules_followed": 100,
+      "weak_share": 33,
+      "coverage": 6,
+      "n_rules_at_start": 3
+    }
+  ],
+  "length_pref": 26,
+  "weak": [
+    "conflict"
+  ],
+  "rules_first": [],
+  "rules_last": [
+    {
+      "rule": "Give blunt feedback, no praise",
+      "confidence": 1.0
+    },
+    {
+      "rule": "Ask more conflict prompts",
+      "confidence": 0.938
+    },
+    {
+      "rule": "Keep replies short: lead with the answer, no preamble",
+      "confidence": 0.938
+    }
+  ],
+  "trace": [
+    {
+      "rule": "Give blunt feedback, no praise",
+      "evidence_count": 13,
+      "confidence": 1.0,
+      "feedback": [
+        {
+          "feedback_id": 9,
+          "session": 2,
+          "tag": "Too gentle",
+          "rating": 4,
+          "text": "Be blunt, no praise."
+        },
+        {
+          "feedback_id": 10,
+          "session": 3,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 11,
+          "session": 3,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 12,
+          "session": 3,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 13,
+          "session": 3,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 14,
+          "session": 4,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 15,
+          "session": 4,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 16,
+          "session": 4,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 17,
+          "session": 4,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 18,
+          "session": 5,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 19,
+          "session": 5,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 20,
+          "session": 5,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 21,
+          "session": 5,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "rule": "Ask more conflict prompts",
+      "evidence_count": 4,
+      "confidence": 0.938,
+      "feedback": [
+        {
+          "feedback_id": 5,
+          "session": 1,
+          "tag": "Wrong focus",
+          "rating": 3,
+          "text": "I struggle with conflict stories. Ask me more conflict prompts."
+        },
+        {
+          "feedback_id": 6,
+          "session": 2,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 7,
+          "session": 2,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 8,
+          "session": 2,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "rule": "Keep replies short: lead with the answer, no preamble",
+      "evidence_count": 4,
+      "confidence": 0.938,
+      "feedback": [
+        {
+          "feedback_id": 1,
+          "session": 1,
+          "tag": "Too long",
+          "rating": 3,
+          "text": ""
+        },
+        {
+          "feedback_id": 2,
+          "session": 1,
+          "tag": "Too long",
+          "rating": 2,
+          "text": ""
+        },
+        {
+          "feedback_id": 3,
+          "session": 1,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        },
+        {
+          "feedback_id": 4,
+          "session": 1,
+          "tag": "Great example",
+          "rating": 5,
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "side_by_side": {
+    "prompt": "Same task, two memories: ask a 'conflict' question, then score an answer (7/10).",
+    "session_1_memory": [
+      "Strong interview answers come from real experiences, not invented ones. I will ask a series of prompts, and you pick a genuine example for each one so we can shape it later. Tell me about a time you disagreed with someone and resolved it. Three or four sentences, real facts only.",
+      "Thank you for sharing that story, it is clear you put real thought into it, so here is how it scored on structure, brevity and impact and one thing to try next time. Nice work, that was a strong answer! Score 7/10. A small idea: add a number to your result."
+    ],
+    "latest_memory": [
+      "Tell me about a time you disagreed with someone and resolved it. Three or four sentences, real facts only.",
+      "Score 7/10. Fix: add a number to your result."
+    ]
+  },
+  "persona": {
+    "name": "Asha",
+    "hidden_preferences": [
+      "hates long answers",
+      "weak on conflict stories",
+      "wants blunt feedback"
+    ]
+  }
+}
